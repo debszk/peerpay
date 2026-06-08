@@ -1,0 +1,30 @@
+package com.peerpay.storage.db;
+
+import com.peerpay.model.Obligation;
+
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
+
+public final class DbObligationTest {
+    private DbObligationTest() {}
+
+    public static void run() {
+        var repo = new ObligationRepository();
+
+        String u1 = "TEST_FROM";
+        String u2 = "TEST_TO";
+
+        Obligation o = new Obligation(
+                u1, u2,
+                new BigDecimal("10.50"),
+                "test from app",
+                LocalDateTime.now().plusDays(3)
+        );
+
+        repo.save(o);
+        System.out.println("Saved obligation id=" + o.getId());
+
+        var list = repo.findForUser(u1);
+        System.out.println("Found for " + u1 + ": " + list.size());
+    }
+}

@@ -1,0 +1,47 @@
+{
+  "users": [
+    {
+      "id": "60722a5f-a3a3-4b64-8c6f-c0c584f901f7",
+      "name": "Ana Pop",
+      "phone": "+40721111222",
+      "ibanMasked": "ROxx **** **** 1234",
+      "bank": "BT",
+      "reliabilityScore": 0.0,
+      "friendIds": [
+        "b20a9ec5-87c8-485d-a242-d2cad18f5155"
+      ]
+    },
+    {
+      "id": "b20a9ec5-87c8-485d-a242-d2cad18f5155",
+      "name": "Vlad Ionescu",
+      "phone": "+40723334455",
+      "ibanMasked": "ROxx **** **** 9876",
+      "bank": "ING",
+      "reliabilityScore": 0.0,
+      "friendIds": [
+        "60722a5f-a3a3-4b64-8c6f-c0c584f901f7"
+      ]
+    }
+  ],
+  "obligations": [
+    {
+      "id": "aa20cacf-7a67-4b53-8abf-e3a4c0dc0ad4",
+      "fromUserId": "b20a9ec5-87c8-485d-a242-d2cad18f5155",
+      "toUserId": "60722a5f-a3a3-4b64-8c6f-c0c584f901f7",
+      "amount": 27.50,
+      "description": "Pizza split",
+      "dueAt": "2026-06-09T05:58:58.304357400",
+      "status": "ACTIVE"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "861df183-82bc-4ffc-a25e-43c67cbc5f48",
+      "userId": "60722a5f-a3a3-4b64-8c6f-c0c584f901f7",
+      "message": "Vlad owes you 27.50 for Pizza",
+      "type": "PAYMENT_PENDING_CONFIRMATION",
+      "createdAt": "2026-06-08T05:58:58.305357500",
+      "read": false
+    }
+  ]
+}
